@@ -1,0 +1,12 @@
+services:
+  nginx:
+    build: 
+        context: ./nginx
+
+  frontend:
+      build: 
+        context: ./frontend
+
+  backend:
+      build: 
+        context: ./backend
